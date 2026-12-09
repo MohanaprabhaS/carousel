@@ -175,6 +175,7 @@ export default App;
 ```
 
 ## OUTPUT
+![alt text](mycaro/ima.png)
 
 
 ## RESULT
